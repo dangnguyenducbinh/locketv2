@@ -830,7 +830,7 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             {
                 section: "🎨 General",
                 items: [
-                    { overlay_id: "caption:standard", source: "local", caption: { type: "standard" } },
+                    { overlay_id: "caption:standard", source: "local", caption: { type: "standard" } , "sort_order": 13},
                     { overlay_id: "caption:link", source: "local", caption: { type: "link" } },
                     { overlay_id: "caption:review", source: "local", caption: { type: "review" } },
                     { overlay_id: "caption:poll", source: "local", caption: { type: "poll" } },
@@ -874,7 +874,7 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             {
                 section: "❄️ Hiệu Ứng Tuyết Rơi",
                 items: [
-                    {"overlay_id": "caption:x7c2a9f1", "source": "remote", "caption": {"type": "static_content", "text": "Lạnh quá đi", "text_color": "#FFFFFF", "max_lines": 1, "effect": "snow", "suggested_reactions": ["🥶", "❄️", "🫶", "☕"], "background": {"colors": ["#1D4ED8", "#0F172A"], "material_blur": "thin"}, "icon": {"type": "emoji", "data": "🥶"}}, "sort_order": 13},
+                    {"overlay_id": "caption:x7c2a9f1", "source": "remote", "caption": {"type": "static_content", "text": "Lạnh quá đi", "text_color": "#FFFFFF", "max_lines": 1, "effect": "snow", "suggested_reactions": ["🥶", "❄️", "🫶", "☕"], "background": {"colors": ["#1D4ED8", "#0F172A"], "material_blur": "thin"}, "icon": {"type": "emoji", "data": "🥶"}}},
                     {"overlay_id": "caption:x3b8e4d2", "source": "remote", "caption": {"type": "static_content", "text": "Hồi chiều trời mưa...", "text_color": "#E0F2FE", "max_lines": 1, "effect": "snow", "suggested_reactions": ["😭", "🌧️", "🎧", "💔"], "background": {"colors": ["#1E3A5F", "#0B132B"], "material_blur": "regular"}, "icon": {"type": "emoji", "data": "🌧️"}}, "sort_order": 14},
                     {"overlay_id": "caption:x9f1c6a3", "source": "remote", "caption": {"type": "static_content", "text": "Mùa hoa nở", "text_color": "#4A0E2E", "max_lines": 1, "effect": "snow", "suggested_reactions": ["🌸", "🥰", "🫶", "🤍"], "background": {"colors": ["#FF9EBB", "#FFD6E7"]}, "icon": {"type": "emoji", "data": "🌸"}}, "sort_order": 15},
                     {"overlay_id": "caption:x5e2d8b4", "source": "remote", "caption": {"type": "static_content", "text": "Đang chill", "text_color": "#FFFFFF", "max_lines": 1, "effect": "snow", "suggested_reactions": ["😴", "🎧", "💜", "🌙"], "background": {"colors": ["#6D28D9", "#1E1B4B"]}, "icon": {"type": "emoji", "data": "🎧"}}, "sort_order": 16},
