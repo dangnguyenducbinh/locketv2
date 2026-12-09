@@ -4,8 +4,8 @@ var DEBUG = false;
 // Thay phản hồi generateCaption (chip trích dẫn, tin nóng...) bằng nội dung của riêng bạn.
 // Script đọc schema trong request rồi tự tạo dữ liệu đúng cấu trúc.
 
-var CAPTION = "SIUUUUUU!";
-var AUTHOR = "cqhvn";
+var CAPTION = "PHÁT HIỆN MỘT NGƯỜI ĐẸP ĐANG XEM LOCKET!";
+var AUTHOR = "dndb";
 
 function num(v) {
   if (v && typeof v === "object" && v.value !== undefined) v = v.value;
