@@ -801,7 +801,7 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
 
     Object.assign(obj.entries, {
         overlay_navigator_enabled: "true",
-        overlays_v2_config: JSON.stringify({ suggestions_enabled: true }),
+        overlays_v2_config: JSON.stringify({ suggestions_enabled: false }),
         captions_enabled: "true",
         music_caption_enabled: "true",
         music_caption_song_preview_enabled: "true",
