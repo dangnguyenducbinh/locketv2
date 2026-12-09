@@ -810,7 +810,7 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
         links_enabled: "true",
         link_enabled_mode: "enabled",
         overlays_send_enabled: "true",
-        caption_interaction_tips_enabled: "true",
+        caption_interaction_tips_enabled: "false",
         overlays_config: JSON.stringify({ legacy_captions_enabled: true, send_enabled: true, view_enabled: true }),
         overlay_dynamic_captions: JSON.stringify([
             "standard", "link", "poll", "color_palette", "review", "music", "location",
