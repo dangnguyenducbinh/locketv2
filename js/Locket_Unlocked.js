@@ -45,9 +45,9 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             tag: "LOCKET GOLD ALL FEATURES",
             tag_gradient: true,
             tag_style: "gold_gradient",
-            title: "Đã mở khoá Locket Gold 💛",
-            image_url: "https://i.ibb.co/CsP9yxny/kilancauvong.png",
-            image_link: "https://i.ibb.co/CsP9yxny/kilancauvong.png",
+            title: "Đã mở khoá Locket Gold ",
+            image_url: "https://i.ibb.co/991b4QXW/kilancauvong.jpg",
+            image_link: "https://i.ibb.co/991b4QXW/kilancauvong.jpg",
             feature_set: [{
                 title: "dndb",
                 body: "Xin chào!"
@@ -728,7 +728,7 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
         widget_sync_token_reload_mode: "clearTokenNever",
         widget_frame_event: JSON.stringify({
             uid: "midautumn_2026",
-            url: "https://i.ibb.co/1tC4q0yk/christmas.png",
+            url: "https://i.ibb.co/Ngv6DHsR/christmas.png",
             use_local_time_zone: true,
             placement: "below",
             start_at: "2020-01-01T00:00:00",
