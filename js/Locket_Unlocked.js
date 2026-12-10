@@ -46,8 +46,8 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             tag_gradient: true,
             tag_style: "gold_gradient",
             title: "Đã mở khoá Locket Gold ",
-            image_url: "https://raw.githubusercontent.com/dangnguyenducbinh/locketv2/main/kilancauvong.jpg",
-            image_link: "https://raw.githubusercontent.com/dangnguyenducbinh/locketv2/main/kilancauvong.jpg",
+            image_url: "https://github.com/dangnguyenducbinh/locketv2/blob/main/kilancauvong.jpg?raw=true",
+            image_link: "https://github.com/dangnguyenducbinh/locketv2/blob/main/kilancauvong.jpg?raw=true",
             feature_set: [{
                 title: "dndb",
                 body: "Xin chào!"
