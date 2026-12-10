@@ -41,13 +41,13 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             interval: 2592000,
             profile_banner: true
         }),
-   /*     feature_discovery_popup_config: JSON.stringify({
+        feature_discovery_popup_config: JSON.stringify({
             tag: "LOCKET GOLD ALL FEATURES",
             tag_gradient: true,
             tag_style: "gold_gradient",
             title: "Đã mở khoá Locket Gold 💛",
-            image_url: "https://raw.githubusercontent.com/dangnguyenducbinh/ducbinh/refs/heads/main/anhvjt.jpg",
-            image_link: "https://raw.githubusercontent.com/dangnguyenducbinh/ducbinh/refs/heads/main/anhvjt.jpg",
+            image_url: "https://i.ibb.co/CsP9yxny/kilancauvong.png",
+            image_link: "https://i.ibb.co/CsP9yxny/kilancauvong.png",
             feature_set: [{
                 title: "dndb",
                 body: "Xin chào!"
@@ -57,7 +57,7 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             start_at: "2020-01-01T00:00:00",
             end_at: "2099-12-31T23:59:59",
             use_local_time_zone: true
-        }), */  //Đây là popup lúc mà up lên gold thành công
+        }),   //Đây là popup lúc mà up lên gold thành công
         android_subscribe_gold_button_enabled: "false",
         profile_badge_visible: "true",
         lunar_new_year_app_icon_enabled: "true"
@@ -728,7 +728,7 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
         widget_sync_token_reload_mode: "clearTokenNever",
         widget_frame_event: JSON.stringify({
             uid: "midautumn_2026",
-            url: "https://raw.githubusercontent.com/dangnguyenducbinh/locketv2/main/christmas.png",
+            url: "https://i.ibb.co/1tC4q0yk/christmas.png",
             use_local_time_zone: true,
             placement: "below",
             start_at: "2020-01-01T00:00:00",
